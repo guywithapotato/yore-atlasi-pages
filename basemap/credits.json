@@ -1,0 +1,49 @@
+{
+  "photos": [
+    {
+      "id": "cappadocia",
+      "title": "Cappadocia balloons",
+      "alt": "Gün doğumunda Göreme üzerinde yükselen sarı ve kırmızı sıcak hava balonları",
+      "author": "A. Levent Tuncay (Leventtuncay)",
+      "date": "2018-08-18",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Cappadocia_balloons.jpg"
+    },
+    {
+      "id": "mardin",
+      "title": "Eski Mardin",
+      "alt": "Mardin Kalesi’nin altındaki yamaca yayılan eski kent",
+      "author": "Hamdigumus",
+      "date": "2013-04-21",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Eski_Mardin.jpg"
+    },
+    {
+      "id": "rize",
+      "title": "Pokut Yayalası",
+      "alt": "Çamlıhemşin’deki Pokut Yaylası ormanlarında sis ve sonbahar renkleri",
+      "author": "Engin Tavlı",
+      "date": "2019-09-29",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Pokut_Yayalas%C4%B1.jpg"
+    }
+  ],
+  "photoChanges": "Wikimedia Commons’tan alınan fotoğrafların boyutları küçültülmüş ve WebP biçimine dönüştürülmüştür. Türevler kaynak fotoğrafın lisansını taşır.",
+  "cartography": [
+    {
+      "title": "Natural Earth I and Natural Earth vectors, 1:10m",
+      "source": "https://www.naturalearthdata.com/downloads/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "title": "Mapzen Terrain Tiles",
+      "source": "https://registry.opendata.aws/terrain-tiles/",
+      "licenseUrl": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "acknowledgments": "Europe terrain data produced using Copernicus data and information funded by the European Union (EU-DEM). Global ETOPO1 terrain data from NOAA, National Centers for Environmental Information, NESDIS, U.S. Department of Commerce. Global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey. Terrain of Austria © offene Daten Österreichs – Digitales Geländemodell Österreich. Elevation reprojected, illuminated, tinted and resampled for the atlas."
+    }
+  ]
+}

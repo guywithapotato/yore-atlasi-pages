@@ -1,0 +1,182 @@
+[
+  {
+    "id": "hevsel-dicle",
+    "provinceId": "21",
+    "prompt": "Diyarbakır surları ile Hevsel Bahçeleri’ni gösteren bir haritada bahçelerin yanında hangi nehri görürsün?",
+    "choices": [
+      "Fırat",
+      "Dicle",
+      "Sakarya",
+      "Aras"
+    ],
+    "correct": 1,
+    "explanation": "Hevsel Bahçeleri surlarla Dicle arasında uzanır. Bu verimli alan tarih boyunca kentin yiyecek ve su ihtiyacını karşılamaya katkıda bulunmuştur.",
+    "sourceTitle": "UNESCO Dünya Mirası Merkezi · Diyarbakır Kalesi ve Hevsel Bahçeleri",
+    "sourceUrl": "https://whc.unesco.org/en/list/1488/"
+  },
+  {
+    "id": "kuskoy-islik",
+    "provinceId": "28",
+    "prompt": "Giresun’un Kuşköy köyünde ıslık dilinin gelişmesini hangi coğrafi koşul açıklıyor?",
+    "choices": [
+      "Gelgitlerle kapanan kıyı yolları",
+      "Yerleşimlerin geniş ovalarda toplanması",
+      "Çöl kumlarının görüşü azaltması",
+      "Engebeli arazide evlerin birbirinden uzak olması"
+    ],
+    "correct": 3,
+    "explanation": "Kuşköy’de insanlar konuşma dilindeki kelimeleri ıslıkla aktarır. Sesin uzağa ulaşması, dağınık yerleşimler arasında haberleşmeyi kolaylaştırır.",
+    "sourceTitle": "Kültür ve Turizm Bakanlığı · Islık Dili ulusal envanter formu",
+    "sourceUrl": "https://ich.unesco.org/doc/src/33899.pdf"
+  },
+  {
+    "id": "catalhoyuk-dam",
+    "provinceId": "42",
+    "prompt": "Çatalhöyük’te sokak bırakılmadan yan yana yapılan evlere insanlar nereden giriyordu?",
+    "choices": [
+      "Damdaki açıklıktan",
+      "Yer altındaki ortak tünelden",
+      "Avluya açılan kemerli kapıdan",
+      "Dış surdaki geçitten"
+    ],
+    "correct": 0,
+    "explanation": "Konya Ovası’ndaki Çatalhöyük’te evler bitişikti. Damdaki açıklık, evin içine geçiş sağlıyordu.",
+    "sourceTitle": "UNESCO Dünya Mirası Merkezi · Çatalhöyük Neolitik Kenti",
+    "sourceUrl": "https://whc.unesco.org/en/list/1405/"
+  },
+  {
+    "id": "kirkpinar-kispet",
+    "provinceId": "22",
+    "prompt": "Edirne’deki Kırkpınar güreşlerinde pehlivanın giydiği kalın deri pantolonun adı nedir?",
+    "choices": [
+      "Cepken",
+      "Bindallı",
+      "Kıspet",
+      "Kepenek"
+    ],
+    "correct": 2,
+    "explanation": "Kıspet, manda ya da sığır derisinden yapılır. Kırkpınar’da güreşe çıkan pehlivanın geleneksel giysisidir.",
+    "sourceTitle": "UNESCO Somut Olmayan Kültürel Miras · Kırkpınar Yağlı Güreş Festivali",
+    "sourceUrl": "https://ich.unesco.org/en/RL/krkpnar-oil-wrestling-festival-00386"
+  },
+  {
+    "id": "letoon-diller",
+    "provinceId": "48",
+    "prompt": "Muğla’daki Letoon’da bulunan üç dilli yazıtta Likçe ve Yunancanın yanında hangi dil yer alır?",
+    "choices": [
+      "Latince",
+      "Aramice",
+      "Frigce",
+      "Urartuca"
+    ],
+    "correct": 1,
+    "explanation": "Yazıtta Likçe ve Yunanca metinlerin yanında Aramice bir özet bulunur. Aynı yazıtta farklı dillerin kullanılması, araştırmacılara metinleri karşılaştırma olanağı verir.",
+    "sourceTitle": "UNESCO Dünya Mirası Merkezi · Xanthos ve Letoon",
+    "sourceUrl": "https://whc.unesco.org/en/list/484/"
+  },
+  {
+    "id": "ahlat-tasi",
+    "provinceId": "13",
+    "prompt": "Ahlatlı ustaların ev, çeşme ve mezar taşı yapımında işledikleri yerel taş nasıl oluşmuştur?",
+    "choices": [
+      "Mercan kalıntılarının birikmesiyle",
+      "Kumulların sıkışmasıyla",
+      "Buzulların tortu bırakmasıyla",
+      "Volkanik etkinlik sonucu"
+    ],
+    "correct": 3,
+    "explanation": "Ahlat taşı, Bitlis’teki Nemrut Dağı’nın eteklerinden çıkarılan volkanik bir taştır. Ustalar taşa el aletleriyle biçim verir ve yüzeyine motif işler.",
+    "sourceTitle": "UNESCO Somut Olmayan Kültürel Miras · Geleneksel Ahlat Taş İşçiliği",
+    "sourceUrl": "https://ich.unesco.org/en/USL/traditional-ahlat-stonework-00655"
+  },
+  {
+    "id": "pamukkale-karbonat",
+    "provinceId": "20",
+    "prompt": "Pamukkale’de basamak biçimli beyaz travertenleri hangi süreç oluşturur?",
+    "choices": [
+      "Kaynak sularındaki kalsiyum karbonatın çökelmesi",
+      "Rüzgârın kıyı kumunu iç kesimlere yığması",
+      "Buzulun vadi yamacını aşındırması",
+      "Akarsuyun deniz kıyısına çakıl taşıması"
+    ],
+    "correct": 0,
+    "explanation": "Denizli’deki sıcak kaynak sularından çöken kalsiyum karbonat yüzeyi kaplar. Birikim sürdükçe basamaklı havuzlar oluşur.",
+    "sourceTitle": "UNESCO Dünya Mirası Merkezi · Hierapolis ve Pamukkale",
+    "sourceUrl": "https://whc.unesco.org/en/list/485/"
+  },
+  {
+    "id": "ani-ticaret",
+    "provinceId": "36",
+    "prompt": "Orta Çağ’da Kars’taki Ani kentinin ticaretini hangi yol üzerindeki konumu güçlendirdi?",
+    "choices": [
+      "Baharat Yolu’nun Hint Okyanusu kolu",
+      "İnka Yolu",
+      "İpek Yolu’nun bir kolu",
+      "Atlantik ötesi ticaret yolu"
+    ],
+    "correct": 2,
+    "explanation": "Ani, İpek Yolu’nun Anadolu’ya açılan kollarından biri üzerindeydi. Kervanların geçtiği bu konum kentin ticari önemini artırdı.",
+    "sourceTitle": "UNESCO Dünya Mirası Merkezi · Ani Arkeolojik Alanı",
+    "sourceUrl": "https://whc.unesco.org/en/list/1518/"
+  },
+  {
+    "id": "mesir-paylasim",
+    "provinceId": "45",
+    "prompt": "Manisa’da Mesir Macunu Festivali’nde küçük kâğıtlara sarılan macun halka geleneksel olarak nasıl dağıtılır?",
+    "choices": [
+      "Nehirde yüzdürülen sepetlere konur",
+      "Sultan Camii’nin kubbe ve minarelerinden saçılır",
+      "Kervansaray kapısında tartılarak satılır",
+      "Bakır kazanlarda sofraya getirilir"
+    ],
+    "correct": 1,
+    "explanation": "Festivalde macun, geleneksel tarife göre 41 çeşit bitki ve baharatla hazırlanır. Küçük paketleri havada yakalamak için insanlar Sultan Camii çevresinde toplanır.",
+    "sourceTitle": "UNESCO Somut Olmayan Kültürel Miras · Mesir Macunu Festivali",
+    "sourceUrl": "https://ich.unesco.org/en/RL/mesir-macunu-festival-00642"
+  },
+  {
+    "id": "hattusa-baskent",
+    "provinceId": "19",
+    "prompt": "Çorum’un Boğazkale ilçesindeki Hattuşa, hangi uygarlığın başkentiydi?",
+    "choices": [
+      "Urartular",
+      "Frigler",
+      "Lidyalılar",
+      "Hititler"
+    ],
+    "correct": 3,
+    "explanation": "Hattuşa’da Hitit saraylarının, tapınaklarının ve surlarının kalıntıları bulunur. Aslanlı Kapı, kentin savunma yapılarından biridir.",
+    "sourceTitle": "UNESCO Dünya Mirası Merkezi · Hitit Başkenti Hattuşa",
+    "sourceUrl": "https://whc.unesco.org/en/list/377/"
+  },
+  {
+    "id": "gobeklitepe-dikme",
+    "provinceId": "63",
+    "prompt": "Göbeklitepe’nin anıtsal yapılarındaki kireçtaşı dikmelerin ayırt edici biçimi hangi harfe benzer?",
+    "choices": [
+      "T",
+      "U",
+      "S",
+      "V"
+    ],
+    "correct": 0,
+    "explanation": "Şanlıurfa’daki Göbeklitepe’de dikmelerin gövdesi üstte yatay bir başlıkla birleşir. Bazılarının üzerinde yabani hayvan kabartmaları vardır.",
+    "sourceTitle": "UNESCO Dünya Mirası Merkezi · Göbeklitepe",
+    "sourceUrl": "https://whc.unesco.org/en/list/1572/"
+  },
+  {
+    "id": "cumalikizik-vakif",
+    "provinceId": "16",
+    "prompt": "Bursa’nın erken Osmanlı dönemindeki kent düzenini anlatan Dünya Mirası alanında hangi vakıf köyü yer alır?",
+    "choices": [
+      "Şirince",
+      "Kuşköy",
+      "Cumalıkızık",
+      "Adatepe"
+    ],
+    "correct": 2,
+    "explanation": "Cumalıkızık, Uludağ eteklerindeki kırsal yerleşimlerle Bursa’daki külliyeler arasındaki bağın izlerini taşır. Köy, şehir merkezindeki yapılarla birlikte Dünya Mirası alanına dahildir.",
+    "sourceTitle": "UNESCO Dünya Mirası Merkezi · Bursa ve Cumalıkızık",
+    "sourceUrl": "https://whc.unesco.org/en/list/1452/"
+  }
+]

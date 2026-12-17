@@ -1,0 +1,39 @@
+[
+  {
+    "id": "whc-1018",
+    "title": "Efes",
+    "category": "Arkeolojik miras",
+    "summary": "Kaystros (Küçük Menderes) ağzında kurulan Efes, kıyı çizgisi batıya çekildikçe yeni yerlere taşınan Helenistik ve Roma yerleşimlerinden oluşur. Celsus Kütüphanesi ve Büyük Tiyatro Roma dönemine aittir; dünyanın yedi harikasından Artemis Tapınağı’ndan ise çok az kalıntı kalmıştır.",
+    "sourceTitle": "UNESCO Dünya Mirası Merkezi · Ephesus (2015)",
+    "sourceUrl": "https://whc.unesco.org/en/list/1018/",
+    "evidence": "documented"
+  },
+  {
+    "id": "whc-1457",
+    "title": "Bergama Çok Katmanlı Kültürel Peyzajı",
+    "category": "Arkeolojik miras",
+    "summary": "Bakırçay Ovası’na yükselen Bergama akropolü, Helenistik Attalos hanedanının başkenti ve antik dünyanın önemli bir bilim merkeziydi. Tapınaklar, tiyatrolar, sunak ve kütüphane eğimli araziye yerleştirilmiştir; kent sonra Roma’nın Asya eyaletinin başkenti olmuş ve Asklepion şifa merkeziyle tanınmıştır.",
+    "sourceTitle": "UNESCO Dünya Mirası Merkezi · Pergamon and its Multi-Layered Cultural Landscape (2014)",
+    "sourceUrl": "https://whc.unesco.org/en/list/1457/",
+    "evidence": "documented"
+  },
+  {
+    "id": "ci-1762",
+    "title": "Tire Beledi Dokuması",
+    "category": "El sanatları",
+    "summary": "Tire beledi dokumasında sade geometrik desenler görülür. Temelde pamuklu olan bu kumaşın çözgüsünde ipek ipliği de kullanılabilir.",
+    "sourceTitle": "TÜRKPATENT · Tire Beledi Dokuması tescil belgesi",
+    "sourceUrl": "https://ci.turkpatent.gov.tr/cografi-isaretler/1762",
+    "evidence": "documented",
+    "locality": "Tire"
+  },
+  {
+    "id": "ci-38028",
+    "title": "İzmir Tulum Peyniri",
+    "category": "Yöresel mutfak",
+    "summary": "İzmir tulumunda süt tek bir il sınırına bağlı değildir. Aydın, Balıkesir, İzmir ve Manisa’dan koyun, keçi ve inek sütü kullanılır. Peynir en az dört ay olgunlaşır.",
+    "sourceTitle": "TÜRKPATENT · İzmir Tulum Peyniri tescil belgesi",
+    "sourceUrl": "https://ci.turkpatent.gov.tr/cografi-isaretler/38028",
+    "evidence": "documented"
+  }
+]

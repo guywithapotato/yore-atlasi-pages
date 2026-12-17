@@ -1,0 +1,39 @@
+[
+  {
+    "id": "whc-1366",
+    "title": "Selimiye Camii ve Külliyesi",
+    "category": "Tarihi mimari",
+    "summary": "Tek büyük kubbesi ve dört ince minaresiyle Selimiye, eski Osmanlı başkenti Edirne’nin siluetine hâkimdir. Mimar Sinan’ın en iyi eseri saydığı külliyede medreseler, arasta, muvakkithane ve kütüphane bulunur; iç mekânda İznik çinilerinin en olgun dönem örnekleri kullanılmıştır.",
+    "sourceTitle": "UNESCO Dünya Mirası Merkezi · Selimiye Mosque and its Social Complex (2011)",
+    "sourceUrl": "https://whc.unesco.org/en/list/1366/",
+    "evidence": "documented"
+  },
+  {
+    "id": "ci-38083",
+    "title": "Edirne Badem Ezmesi",
+    "category": "Yöresel mutfak",
+    "summary": "Edirne badem ezmesinde yörede yetişen Hacı Alibey çeşidi kullanılır. Sert kabuklu tombul bademlerin içi kurutulur, öğütülür ve şerbetle birleştirilir.",
+    "sourceTitle": "TÜRKPATENT · Edirne Badem Ezmesi tescil belgesi",
+    "sourceUrl": "https://ci.turkpatent.gov.tr/cografi-isaretler/38083",
+    "evidence": "documented"
+  },
+  {
+    "id": "ci-38266",
+    "title": "Meriç Yer Fıstığı",
+    "category": "Flora ve fauna",
+    "summary": "Meriç’in yer fıstığı küçük taneli, kızıl ve ince zarlıdır. Dış kabuğu kolay kırılır. İlçede yetiştirilen ürün hem çerez hem yağlık olarak değerlendirilir.",
+    "sourceTitle": "TÜRKPATENT · Meriç Yer Fıstığı tescil belgesi",
+    "sourceUrl": "https://ci.turkpatent.gov.tr/cografi-isaretler/38266",
+    "evidence": "documented",
+    "locality": "Meriç"
+  },
+  {
+    "id": "ich-00386",
+    "title": "Kırkpınar’ın pehlivan havaları",
+    "category": "Halk müziği ve festivaller",
+    "summary": "Edirne’deki Kırkpınar Yağlı Güreşleri’nde davul ve zurna eşliğinde pehlivan havaları çalınır. Müzisyenler bu ezgileri usta çırak ilişkisi içinde öğrenir.",
+    "sourceTitle": "UNESCO · Kırkpınar adaylık dosyası, Davul – Zurna players",
+    "sourceUrl": "https://ich.unesco.org/doc/src/07485-EN.pdf",
+    "evidence": "documented"
+  }
+]

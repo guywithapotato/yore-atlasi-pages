@@ -1,0 +1,30 @@
+[
+  {
+    "id": "whc-484",
+    "title": "Ksanthos-Letoon",
+    "category": "Arkeolojik miras",
+    "summary": "Likya’nın başkenti olan bu alan, özellikle mezar sanatında Likya geleneklerinin Helen etkisiyle harmanlandığını gösterir. Buradaki yazıtlar, Likya halkının tarihini ve Hint-Avrupa kökenli dilini anlamak için temel kaynaklardır.",
+    "sourceTitle": "UNESCO Dünya Mirası Merkezi · Xanthos-Letoon (1988)",
+    "sourceUrl": "https://whc.unesco.org/en/list/484/",
+    "evidence": "documented"
+  },
+  {
+    "id": "ci-5785",
+    "title": "Antalya Paça Çorbası",
+    "category": "Yerel dil",
+    "summary": "Antalya’da “koşma”, paça çorbasının yanında verilen susamsız simittir. Çorbanın terbiyesinde yumurta ve una ek olarak safran kullanılır.",
+    "sourceTitle": "TÜRKPATENT · Antalya Paça Çorbası tescil belgesi",
+    "sourceUrl": "https://ci.turkpatent.gov.tr/cografi-isaretler/5785",
+    "evidence": "documented"
+  },
+  {
+    "id": "ci-9502",
+    "title": "Alanya Fıstıklı Limonata",
+    "category": "Yöresel mutfak",
+    "summary": "Alanya’da limon ve portakalla hazırlanan limonataya kabuğu soyulmuş, tuzsuz kavrulmuş yer fıstıkları eklenir.",
+    "sourceTitle": "TÜRKPATENT · Alanya Fıstıklı Limonata tescil belgesi",
+    "sourceUrl": "https://ci.turkpatent.gov.tr/cografi-isaretler/9502",
+    "evidence": "documented",
+    "locality": "Alanya"
+  }
+]

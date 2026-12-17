@@ -1,0 +1,30 @@
+[
+  {
+    "id": "whc-1518",
+    "title": "Ani Arkeolojik Alanı",
+    "category": "Arkeolojik miras",
+    "summary": "Ermenistan ile doğal sınır oluşturan bir vadiye bakan platodaki Ani, konut, dini ve askeri yapıları bir arada barındıran bir Orta Çağ kentidir. 10. ve 11. yüzyıllarda Bagratlı Ermeni krallığının başkenti olarak İpek Yolu’nun bir kolunu denetlemiş; Moğol istilası ve 1319 depremi kentin gerilemesini başlatmıştır.",
+    "sourceTitle": "UNESCO Dünya Mirası Merkezi · Archaeological Site of Ani (2016)",
+    "sourceUrl": "https://whc.unesco.org/en/list/1518/",
+    "evidence": "documented"
+  },
+  {
+    "id": "ci-5085",
+    "title": "Sarıkamış Obsidyen Taşı",
+    "category": "Doğal miras",
+    "summary": "Sarıkamış obsidyeni kristal yapısı bulunmayan doğal bir volkanik camdır. İnce ve kırılmaya yatkın yapısı, ona biçim vermeyi güçleştirir.",
+    "sourceTitle": "TÜRKPATENT · Sarıkamış Obsidyen Taşı tescil belgesi",
+    "sourceUrl": "https://ci.turkpatent.gov.tr/cografi-isaretler/5085",
+    "evidence": "documented",
+    "locality": "Sarıkamış"
+  },
+  {
+    "id": "ci-3402",
+    "title": "Kars Kaz Eti",
+    "category": "Yöresel mutfak",
+    "summary": "Kars’ın yerli kazlarında güz dönemi önemlidir. Geleneksel hazırlıkta et bütün olarak baskıya alınır, tuzlanır ve beş ila on gün açık havada kurutulur.",
+    "sourceTitle": "TÜRKPATENT · Kars Kaz Eti tescil belgesi",
+    "sourceUrl": "https://ci.turkpatent.gov.tr/cografi-isaretler/3402",
+    "evidence": "documented"
+  }
+]
